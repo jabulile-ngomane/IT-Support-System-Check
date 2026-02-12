@@ -1,18 +1,16 @@
 # IT Support Practical Task – System Check & Troubleshooting
 
 ## 📌 Overview
-This project demonstrates basic IT Support skills including:
+This task demonstrates basic IT Support skills, including:
 - System information retrieval
 - Network configuration verification
 - Internet connectivity testing
 - Simulated troubleshooting scenario
-- Documentation of resolution process
+- Documentation of the resolution process
 
 This task was completed as part of **Course 1: Technical Support Fundamentals**.
 
----
-
-## 1️⃣ System Information
+## System Information
 
 **Operating System:** Windows 10 / 11  
 **System Type:** 64-bit Operating System  
@@ -23,15 +21,9 @@ This task was completed as part of **Course 1: Technical Support Fundamentals**.
 windows + R
 msinfo32
 
-### Screenshot:
+## Network Status Verification
 
-Example:
-
----
-
-## 2️⃣ Network Status Verification
-
-To verify network configuration, the following commands were executed:
+To verify network configuration, the following commands were executed through the command prompt:
 ipconfig
 ping google.com
 
@@ -41,13 +33,7 @@ ping google.com
 - Default Gateway: (Insert gateway)
 - Internet Status: Connected
 
-### Screenshot:
-
-Example:
-
----
-
-## 3️⃣ Simulated Issue – Internet Disconnection
+## Simulated Issue – Internet Disconnection
 
 ### Scenario:
 Wi-Fi adapter was manually disabled to simulate a network failure.
@@ -64,13 +50,8 @@ Please check the name and try again.
 - DNS server unreachable
 - Network adapter disconnected
 
-### Screenshot:
 
-Example:
-
----
-
-## 4️⃣ Troubleshooting & Resolution
+## Troubleshooting & Resolution
 
 ### Steps Taken:
 
@@ -87,37 +68,25 @@ ping google.com
 - Internet connectivity restored
 - Ping replies received successfully
 
-### Screenshot:
+## Conclusion
 
-Example:
+This task demonstrates the steps I took to troubleshoot a network issue by:
 
----
-
-## 5️⃣ Conclusion
-
-This practical task demonstrates:
-
-- Understanding of system specifications
+- Understanding the system specifications
 - Basic networking concepts (IP address, DNS, gateway)
 - Use of command-line tools
 - Structured troubleshooting methodology
 - Problem identification and resolution
 - Professional documentation practices
 
-This exercise reflects core responsibilities of an IT Support Specialist and aligns with foundational technical support principles.
-
----
-
-## 🛠 Tools Used
+## Tools Used
 - Windows Command Prompt
 - System Information Utility (msinfo32)
 - GitHub for documentation
 
----
-
-## 👩🏽‍💻 Author
+## Author
 Jabulile Ngomane  
-IT Support | AI Enthusiast  
+Aspiring IT Support Specialist 
 
 
 
