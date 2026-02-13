@@ -1,4 +1,4 @@
-# IT Support Practical Task – System Check & Troubleshooting
+# System Check & Troubleshooting
 
 ## 📌 Overview
 This task demonstrates basic IT Support skills, including:
